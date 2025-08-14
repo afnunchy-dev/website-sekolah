@@ -1,0 +1,72 @@
+/* Mode Gelap */
+body.dark {
+  background-color: #121212;
+  color: #ddd;
+}
+
+body.dark header {
+  background-color: #0d1a40;
+}
+
+body.dark nav ul li a {
+  color: #ddd;
+}
+
+body.dark .hero {
+  /* Bisa buat hero lebih gelap */
+  background-color: rgba(0,0,0,0.6);
+  background-blend-mode: multiply;
+}
+
+body.dark .hero .btn {
+  background-color: #ffc107;
+  color: #222;
+}
+
+body.dark .content {
+  background-color: #222;
+}
+
+body.dark .content.gray {
+  background-color: #333;
+}
+
+body.dark footer {
+  background-color: #111;
+  color: #888;
+}
+
+/* Efek scroll pada header */
+header.scrolled {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  transition: box-shadow 0.3s ease;
+}
+
+/* Tombol toggle mode */
+#toggleModeBtn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #ffcc00;
+  border: none;
+  padding: 10px 15px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  z-index: 1000;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark #toggleModeBtn {
+  background-color: #ffc107;
+  color: #222;
+}
+
+header {
+  transition: box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+header.scrolled {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  background-color: #003080; /* Bisa kamu ganti warna sesuai selera */
+}
